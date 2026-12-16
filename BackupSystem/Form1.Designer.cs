@@ -221,7 +221,7 @@ namespace BackupSystem
             dgvResults.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             dgvResults.BackgroundColor = SystemColors.ButtonHighlight;
             dgvResults.Columns.AddRange(new DataGridViewColumn[] { colDestination, colId, colMessage });
-            dgvResults.Location = new Point(15, 240);
+            dgvResults.Location = new Point(14, 283);
             dgvResults.Margin = new Padding(4, 3, 4, 3);
             dgvResults.Name = "dgvResults";
             dgvResults.ReadOnly = true;

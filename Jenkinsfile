@@ -1,6 +1,6 @@
 pipeline {
     agent any
-    
+
     stages {
         stage('Checkout') {
             steps {
@@ -8,17 +8,27 @@ pipeline {
                 bat 'dir'
             }
         }
+        stage('Lint') {
+            steps {
+                echo 'Статический анализ кода BackupSystem...'
+                bat 'dotnet restore Backup.sln && dotnet build Backup.sln --no-restore --configuration Release > lint_report.txt 2>&1 || exit /b 0'
+            }
+            post {
+                always {
+                    archiveArtifacts artifacts: 'lint_report.txt', allowEmptyArchive: true
+                }
+            }
+        }
         stage('Build') {
             steps {
-                echo 'Сборка проекта BackupSystem...'
-                bat 'dotnet build BackupSystem.sln || echo "Сборка пропущена (нет dotnet или ошибка)"'
+                echo 'Сборка проекта Backup...'
+                bat 'dotnet build Backup.sln || echo "Сборка пропущена (нет dotnet или ошибка)"'
             }
         }
         stage('Test') {
             steps {
                 echo 'Запуск тестов...'
-                // Запускаем тесты
-                bat 'dotnet test BackupSystem.sln || echo "Тесты пропущены"'
+                bat 'dotnet test Backup.sln || echo "Тесты пропущены"'
             }
         }
     }

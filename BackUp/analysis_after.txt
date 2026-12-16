@@ -1,0 +1,10 @@
+﻿
+CSC : warning SCS9999: This package is legacy and is no longer maintained. (https://security-code-scan.github.io/#SCS9999) [C:\Users\ustuz\LABWORKS\ОПР_ЛАБА_5\BackUp_posle\BackUp\BackUp.csproj]
+C:\Users\ustuz\LABWORKS\ОПР_ЛАБА_5\BackUp_posle\BackUp\Program.cs(1,1): warning SA1633: Заголовок файла отсутствует или расположен не в начале файла. (https://dotnetanalyzers.github.io/StyleCopAnalyzers/SA1633.html) [C:\Users\ustuz\LABWORKS\ОПР_ЛАБА_5\BackUp_posle\BackUp\BackUp.csproj]
+C:\Users\ustuz\LABWORKS\ОПР_ЛАБА_5\BackUp_posle\BackUp\Properties\AssemblyInfo.cs(1,1): warning SA1633: Заголовок файла отсутствует или расположен не в начале файла. (https://dotnetanalyzers.github.io/StyleCopAnalyzers/SA1633.html) [C:\Users\ustuz\LABWORKS\ОПР_ЛАБА_5\BackUp_posle\BackUp\BackUp.csproj]
+C:\Users\ustuz\LABWORKS\ОПР_ЛАБА_5\BackUp_posle\BackUp\Program.cs(13,21): warning SA1400: Элемент 'Main' должен объявлять модификатор доступа (https://dotnetanalyzers.github.io/StyleCopAnalyzers/SA1400.html) [C:\Users\ustuz\LABWORKS\ОПР_ЛАБА_5\BackUp_posle\BackUp\BackUp.csproj]
+C:\Users\ustuz\LABWORKS\ОПР_ЛАБА_5\BackUp_posle\BackUp\Form1.cs(61,56): warning S3267: Loop should be simplified by calling Select(destination => destination.Name) [C:\Users\ustuz\LABWORKS\ОПР_ЛАБА_5\BackUp_posle\BackUp\BackUp.csproj]
+C:\Users\ustuz\LABWORKS\ОПР_ЛАБА_5\BackUp_posle\BackUp\BackupManager.cs(73,23): warning S2325: Make 'RestoreFrom' a static method. [C:\Users\ustuz\LABWORKS\ОПР_ЛАБА_5\BackUp_posle\BackUp\BackUp.csproj]
+C:\Users\ustuz\LABWORKS\ОПР_ЛАБА_5\BackUp_posle\BackUp\Form1.cs(178,22): warning SA1300: Имя элемента 'clbDestinations_ItemCheck' должно начинаться с прописной буквы (https://dotnetanalyzers.github.io/StyleCopAnalyzers/SA1300.html) [C:\Users\ustuz\LABWORKS\ОПР_ЛАБА_5\BackUp_posle\BackUp\BackUp.csproj]
+CSC : warning SA0001: Анализ XML-комментариев отключен настройками проекта (https://dotnetanalyzers.github.io/StyleCopAnalyzers/SA0001.html) [C:\Users\ustuz\LABWORKS\ОПР_ЛАБА_5\BackUp_posle\BackUp\BackUp.csproj]
+  BackUp -> C:\Users\ustuz\LABWORKS\ОПР_ЛАБА_5\BackUp_posle\BackUp\bin\Debug\BackUp.exe

@@ -8,6 +8,7 @@
     <Nullable>disable</Nullable>
     <RootNamespace>BackupSystem</RootNamespace>
     <AssemblyName>BackupSystem</AssemblyName>
+<GenerateDocumentationFile>true</GenerateDocumentationFile>
    </PropertyGroup>
 
   <ItemGroup>
